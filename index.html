@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gilam Dokoni — sifatli gilamlar</title>
+  <meta name="description" content="Klassik, zamonaviy va bolalar gilamlari. Yetkazib berish, o'lcham bo'yicha buyurtma.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span data-i18n="brand">Gilam Dokoni</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#catalog" data-i18n="nav.catalog">Katalog</a>
+        <a href="#calculator" data-i18n="nav.calculator">Kalkulyator</a>
+        <a href="#services" data-i18n="nav.services">Xizmatlar</a>
+        <a href="#about" data-i18n="nav.about">Biz haqimizda</a>
+        <a href="#contact" data-i18n="nav.contact">Aloqa</a>
+      </nav>
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Til / Язык">
+          <button class="lang__btn" data-lang="uz">UZ</button>
+          <button class="lang__btn" data-lang="ru">RU</button>
+        </div>
+        <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Uyingizga iliqlik</p>
+          <h1 data-i18n="hero.title">Har bir xonaga mos gilam</h1>
+          <p class="hero__lead" data-i18n="hero.lead">Klassik va zamonaviy gilamlar, istalgan o'lchamda. Shahar bo'ylab bepul yetkazib beramiz.</p>
+          <div class="hero__buttons">
+            <a href="#catalog" class="btn btn--primary" data-i18n="hero.cta">Katalogni ko'rish</a>
+            <a href="#contact" class="btn btn--ghost" data-i18n="hero.cta2">Bog'lanish</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong>500+</strong><span data-i18n="hero.stat1">turdagi gilam</span></li>
+            <li><strong>10</strong><span data-i18n="hero.stat2">yillik tajriba</span></li>
+            <li><strong>3000+</strong><span data-i18n="hero.stat3">mamnun mijoz</span></li>
+          </ul>
+        </div>
+        <div class="hero__art" id="heroArt" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="catalog.title">Katalog</h2>
+          <p data-i18n="catalog.subtitle">Narxlar 1 kvadrat metr uchun ko'rsatilgan</p>
+        </div>
+        <div class="filters" id="filters"></div>
+        <div class="grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="calculator">
+      <div class="container calc">
+        <div class="calc__text">
+          <h2 data-i18n="calc.title">Narx kalkulyatori</h2>
+          <p data-i18n="calc.subtitle">Gilam turini va o'lchamini tanlang, taxminiy narxni bilib oling.</p>
+        </div>
+        <form class="calc__form" id="calcForm">
+          <label>
+            <span data-i18n="calc.product">Gilam turi</span>
+            <select id="calcProduct"></select>
+          </label>
+          <div class="calc__row">
+            <label>
+              <span data-i18n="calc.width">Eni (m)</span>
+              <input type="number" id="calcWidth" min="0.5" max="10" step="0.1" value="2">
+            </label>
+            <label>
+              <span data-i18n="calc.length">Bo'yi (m)</span>
+              <input type="number" id="calcLength" min="0.5" max="20" step="0.1" value="3">
+            </label>
+          </div>
+          <div class="calc__result">
+            <span><span data-i18n="calc.area">Maydon</span>: <strong id="calcArea">6 m²</strong></span>
+            <span class="calc__total"><span data-i18n="calc.total">Jami</span>: <strong id="calcTotal">—</strong></span>
+          </div>
+          <a href="#" class="btn btn--primary" id="calcOrder" target="_blank" rel="noopener" data-i18n="calc.order">Telegram orqali buyurtma berish</a>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="services.title">Xizmatlarimiz</h2>
+        </div>
+        <div class="services">
+          <article class="service">
+            <div class="service__icon">🚚</div>
+            <h3 data-i18n="services.s1.title">Bepul yetkazib berish</h3>
+            <p data-i18n="services.s1.text">Shahar ichida 1 kun ichida uyingizgacha olib boramiz.</p>
+          </article>
+          <article class="service">
+            <div class="service__icon">📐</div>
+            <h3 data-i18n="services.s2.title">O'lcham bo'yicha</h3>
+            <p data-i18n="services.s2.text">Xonangiz o'lchamiga moslab kesib, chetlarini tikib beramiz.</p>
+          </article>
+          <article class="service">
+            <div class="service__icon">🧼</div>
+            <h3 data-i18n="services.s3.title">Gilam yuvish</h3>
+            <p data-i18n="services.s3.text">Professional yuvish va quritish, olib ketish va qaytarish bilan.</p>
+          </article>
+          <article class="service">
+            <div class="service__icon">💳</div>
+            <h3 data-i18n="services.s4.title">Muddatli to'lov</h3>
+            <p data-i18n="services.s4.text">Bo'lib to'lash imkoniyati, qo'shimcha foizlarsiz.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="about">
+      <div class="container about">
+        <div class="about__art" id="aboutArt" aria-hidden="true"></div>
+        <div>
+          <h2 data-i18n="about.title">Biz haqimizda</h2>
+          <p data-i18n="about.p1">Gilam Dokoni 10 yildan beri xaridorlarga sifatli gilamlar taklif qilib kelmoqda. Mahalliy va xorijiy ishlab chiqaruvchilarning mahsulotlari bizda.</p>
+          <p data-i18n="about.p2">Har bir gilamni o'zimiz tanlaymiz: ip sifati, bo'yoq chidamliligi va to'qish zichligini tekshiramiz.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact">
+        <div>
+          <h2 data-i18n="contact.title">Aloqa</h2>
+          <ul class="contact__list">
+            <li><span data-i18n="contact.phone">Telefon</span>: <a id="contactPhone" href="#"></a></li>
+            <li><span data-i18n="contact.telegram">Telegram</span>: <a id="contactTelegram" href="#" target="_blank" rel="noopener"></a></li>
+            <li><span data-i18n="contact.address">Manzil</span>: <span data-i18n="contact.addressValue">Toshkent sh., Chilonzor tumani</span></li>
+            <li><span data-i18n="contact.hours">Ish vaqti</span>: <span data-i18n="contact.hoursValue">Har kuni 9:00 – 20:00</span></li>
+          </ul>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <h3 data-i18n="form.title">Qayta qo'ng'iroq qilamiz</h3>
+          <input type="text" id="formName" required data-i18n-placeholder="form.name" placeholder="Ismingiz">
+          <input type="tel" id="formPhone" required data-i18n-placeholder="form.phone" placeholder="Telefon raqamingiz">
+          <textarea id="formMessage" rows="3" data-i18n-placeholder="form.message" placeholder="Xabar (ixtiyoriy)"></textarea>
+          <button type="submit" class="btn btn--primary" data-i18n="form.submit">Yuborish</button>
+          <p class="form__note" data-i18n="form.note">Xabar Telegram orqali yuboriladi.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> <span data-i18n="brand">Gilam Dokoni</span></span>
+      <span data-i18n="footer.rights">Barcha huquqlar himoyalangan</span>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal__box" role="dialog" aria-modal="true">
+      <button class="modal__close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal__art" id="modalArt"></div>
+      <div class="modal__body">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <ul class="modal__specs" id="modalSpecs"></ul>
+        <p class="modal__price" id="modalPrice"></p>
+        <a href="#" class="btn btn--primary" id="modalOrder" target="_blank" rel="noopener" data-i18n="product.order">Buyurtma berish</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/carpet.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
