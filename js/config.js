@@ -1,6 +1,6 @@
 // Do'kon ma'lumotlari: shu yerni o'zingizniki bilan almashtiring.
 window.SHOP = {
-  phone: "+998 90 123 45 67",
-  telegram: "gilam_dokoni", // @ belgisisiz
+  phone: "", // masalan "+998 90 000 00 00". Bo'sh bo'lsa, saytda telefon qatori chiqmaydi
+  telegram: "ADD_885", // @ belgisisiz
   currency: { uz: "so'm", ru: "сум" }
 };

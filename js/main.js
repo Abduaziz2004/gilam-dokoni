@@ -129,8 +129,12 @@
   ["#calcProduct", "#calcWidth", "#calcLength"].forEach((s) => $(s).addEventListener("input", updateCalc));
 
   // ---------- Aloqa ----------
-  $("#contactPhone").textContent = SHOP.phone;
-  $("#contactPhone").href = "tel:" + SHOP.phone.replace(/\s/g, "");
+  if (SHOP.phone) {
+    $("#contactPhone").textContent = SHOP.phone;
+    $("#contactPhone").href = "tel:" + SHOP.phone.replace(/\s/g, "");
+  } else {
+    $("#contactPhone").closest("li").remove();
+  }
   $("#contactTelegram").textContent = "@" + SHOP.telegram;
   $("#contactTelegram").href = "https://t.me/" + SHOP.telegram;
 
