@@ -38,6 +38,8 @@ h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); margin-bottom: 12px; }
 .btn--small:hover { background: var(--primary); color: #fff; }
 
 /* ---------- Header ---------- */
+.demo { margin: 0; padding: 8px 20px; background: var(--text); color: #fff; text-align: center; font-size: .85rem; }
+
 .header {
   position: sticky; top: 0; z-index: 50; background: rgba(250, 246, 239, .92);
   backdrop-filter: blur(8px); border-bottom: 1px solid rgba(0, 0, 0, .06);

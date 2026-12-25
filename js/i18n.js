@@ -1,5 +1,6 @@
 window.I18N = {
   uz: {
+    "demo": "Namuna loyiha: do'kon, narxlar va manzil o'ylab topilgan.",
     "brand": "Gilam Dokoni",
     "nav.catalog": "Katalog",
     "nav.calculator": "Kalkulyator",
@@ -65,6 +66,7 @@ window.I18N = {
     "msg.callback": "Qayta qo'ng'iroq so'rovi.\nIsm: {name}\nTelefon: {phone}\nXabar: {message}"
   },
   ru: {
+    "demo": "Демо-проект: магазин, цены и адрес вымышлены.",
     "brand": "Gilam Dokoni",
     "nav.catalog": "Каталог",
     "nav.calculator": "Калькулятор",

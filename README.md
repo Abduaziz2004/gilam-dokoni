@@ -1,6 +1,6 @@
 # Gilam Dokoni
 
-Gilam do'koni uchun vitrina sayt (o'zbekcha va ruscha).
+Gilam do'koni uchun vitrina sayt (o'zbekcha va ruscha). Bu namuna loyiha: do'kon, narxlar va manzil o'ylab topilgan.
 
 ## Imkoniyatlar
 
